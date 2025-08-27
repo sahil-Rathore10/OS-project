@@ -53,7 +53,6 @@ Font Awesome – Icons
 
 📸 Screenshots
 
-(Add screenshots of your desktop UI, taskbar, and open windows here)
 
 ⚡ How to Run
 
